@@ -1,0 +1,8 @@
+# Local build artifacts — releases are published as GitHub release assets.
+*.upos
+*.upos-emmc
+*.part
+*.img
+*.img.xz
+*.img.gz
+SHA256SUMS
